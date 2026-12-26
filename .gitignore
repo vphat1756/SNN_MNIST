@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+
+# Dữ liệu, cache & checkpoint (rất nặng, không đẩy lên GitHub)
+data/
+cache/
+checkpoints/
+datasets/
+*.pth
+*.pt
+*.zip
+*.tar.gz
